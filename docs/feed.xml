@@ -6,7 +6,14 @@
   <language>en-us</language>
   <description>Automated daily round-up of reporting from independent and investigative journalists, with on-air attribution and source links.</description>
   <itunes:author>Automated round-up</itunes:author>
-  <lastBuildDate>Wed, 02 Dec 2026 09:19:59 +0000</lastBuildDate>
+  <lastBuildDate>Thu, 03 Dec 2026 13:43:30 +0000</lastBuildDate>
+  <item>
+    <title>The Independent Wire — December 03, 2026</title>
+    <description>12 stories from independent journalists including Aaron Rupar, Bellingcat, Drop Site team, Judd Legum, Marisa Kabas, Matt Taibbi. Full source links on the episode page.</description>
+    <enclosure url="https://krishna-coder6111.github.io/the-independent-wire/episodes/2026-12-03/episode.mp3" length="2106720" type="audio/mpeg"/>
+    <guid isPermaLink="false">2026-12-03</guid>
+    <pubDate>Thu, 03 Dec 2026 13:42:27 +0000</pubDate>
+  </item>
   <item>
     <title>The Independent Wire — December 02, 2026</title>
     <description>11 stories from independent journalists including Aaron Rupar, Bellingcat, Bellingcat team, Drop Site team, Judd Legum, Ken Klippenstein. Full source links on the episode page.</description>
